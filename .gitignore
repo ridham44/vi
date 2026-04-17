@@ -2,7 +2,7 @@
 node_modules/
 
 # Ignore .env file
-.env
 
 # Ignore log files
 *.log
+config.bat
